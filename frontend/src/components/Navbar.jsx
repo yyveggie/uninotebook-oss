@@ -63,7 +63,7 @@ function Navbar(props) {
             onClick={onLogoClick}
             style={onLogoClick ? { cursor: 'pointer' } : {}}
           >
-            <div className="home-logo-mark">Unb</div>
+            <img className="home-logo-mark" src="/uninotebook-logo.svg" alt="" width="34" height="34" />
             <div className="home-logo-text-container">
               <span className="logo-text">UniNotebook</span>
             </div>

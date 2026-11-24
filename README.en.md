@@ -1,12 +1,28 @@
-# UniNotebook
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/uninotebook-dark.svg">
+    <img src="docs/logo/uninotebook-light.svg" alt="UniNotebook" width="500">
+  </picture>
+</p>
 
-[简体中文](README.md) · **English**
+<h1 align="center">An open-source NotebookLM that runs on your computer.</h1>
 
-UniNotebook turns papers, textbooks and web pages into material you can question and review. It runs on your own computer with your own API keys.
+<p align="center">
+  Turn papers, textbooks and web pages into material you can question and review.<br>
+  Bring your own API key. No sign-up, no login.
+</p>
 
-Claude Opus 4.8 wrote most of the project, from the backend and frontend to the tests. The product idea comes from Google NotebookLM.
+<p align="center">
+  <a href="README.md">简体中文</a> · <b>English</b>
+</p>
+
+<p align="center">
+  <a href="#quick-start"><img alt="Quick start" src="https://img.shields.io/badge/QUICK%20START-2f8f6b?style=for-the-badge"></a>
+</p>
 
 ![Document workspace](docs/screenshots/workspace.png)
+
+Claude Opus 4.8 wrote most of the project, from the backend and frontend to the tests. The product idea comes from Google NotebookLM.
 
 ## What it does
 

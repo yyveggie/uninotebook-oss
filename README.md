@@ -1,12 +1,28 @@
-# UniNotebook
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/uninotebook-dark.svg">
+    <img src="docs/logo/uninotebook-light.svg" alt="UniNotebook" width="500">
+  </picture>
+</p>
 
-**简体中文** · [English](README.en.md)
+<h1 align="center">跑在你电脑上的开源版 NotebookLM。</h1>
 
-把论文、教材和网页变成可以对话、可以复习的学习材料。运行在你自己的电脑上，用你自己的 API Key。
+<p align="center">
+  把论文、教材和网页变成可以对话、可以复习的学习材料。<br>
+  用你自己的 API Key，不用注册，也不用登录。
+</p>
 
-这个项目从后端、前端到测试，主要由 Claude Opus 4.8 完成。产品思路来自 Google NotebookLM。
+<p align="center">
+  <b>简体中文</b> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <a href="#快速开始"><img alt="快速开始" src="https://img.shields.io/badge/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B-2f8f6b?style=for-the-badge"></a>
+</p>
 
 ![文档工作台](docs/screenshots/workspace.png)
+
+这个项目从后端、前端到测试，主要由 Claude Opus 4.8 完成。产品思路来自 Google NotebookLM。
 
 ## 能做什么
 

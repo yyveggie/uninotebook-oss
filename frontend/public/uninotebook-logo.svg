@@ -1,14 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22c55e"/>
-      <stop offset="1" stop-color="#0ea5e9"/>
-    </linearGradient>
-  </defs>
-  <rect x="4" y="4" width="40" height="40" rx="12" fill="url(#bg)" />
-  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central"
-        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif"
-        font-size="18" font-weight="700" fill="#f9fafb">
-    Unb
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<rect width="256" height="256" rx="58" fill="#1a1a1a"/>
+<g fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round">
+  <path d="M52 84 H98 C134 84 140 128 170 128"/>
+  <path d="M70 128 H170"/>
+  <path d="M60 172 H98 C134 172 140 128 170 128"/>
+</g>
+<circle cx="184" cy="128" r="24" fill="#72c3a5"/>
 </svg>
