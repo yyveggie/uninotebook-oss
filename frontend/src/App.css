@@ -217,9 +217,13 @@ body {
 .logo-text {
   font-size: 1.2rem;
   font-weight: 600;
-  color: #134134;
+  color: #1a1a1a;
   white-space: nowrap;
   letter-spacing: -0.3px;
+}
+
+.logo-text-uni {
+  color: #72c3a5;
 }
 
 /* 首页认证按钮 */

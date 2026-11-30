@@ -65,7 +65,7 @@ function Navbar(props) {
           >
             <img className="home-logo-mark" src="/uninotebook-logo.svg" alt="" width="34" height="34" />
             <div className="home-logo-text-container">
-              <span className="logo-text">UniNotebook</span>
+              <span className="logo-text"><span className="logo-text-uni">Uni</span>Notebook</span>
             </div>
           </div>
 
